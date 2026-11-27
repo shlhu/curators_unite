@@ -22,3 +22,9 @@ An open-source (Apache 2.0), Folding@home-style network of personalized AI playt
 2. **Phase 2 — Basic Personalized Curation:** Define shareable preference profiles and generate taste-aligned, Steam-style reviews with verifiable video receipts.
 3. **Phase 3 — Sharing Network & Aggregation:** Stand up the basic distributed sharing setup so friends and collaborators can contribute tokens/compute and aggregate results.
 4. **Phase 4 — Polish:** Harden reliability, UX, and discovery feeds into a usable product.
+
+## Unsolved Bottlenecks
+
+- **Pre-play signals don't measure creative value:** Store copy, tags, screenshots, and trailers are cheap to polish, and compiled binaries don't reveal game feel or originality—meaning actual gameplay is the only reliable signal.
+- **Setup & sandbox overhead vs. release volume:** Downloading, safely sandboxing (malware risk), and VLM-playtesting dozens of daily releases doesn't scale for a small group without either zero-install cloud/browser streaming or a large existing contributor network.
+- **Implicit signals still lag:** Non-review metrics (SteamDB concurrent players, wishlist velocity, Next Fest charts) still depend on humans finding the game first.
