@@ -1,6 +1,6 @@
 # Curators Unite
 
-An open-source (Apache 2.0), Folding@home-style distributed network of personal AI playtesters that scout new releases, produce verifiable video receipts, and filter out AI slop.
+An open-source (Apache 2.0), Folding@home-style network of personal AI playtesters that scout new releases, produce verifiable video receipts, and filter out AI slop. Currently an early-stage prototype built to share and test with friends.
 
 ## The Problem
 
