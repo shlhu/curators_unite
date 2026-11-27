@@ -1,6 +1,6 @@
 # Curators Unite
 
-An open-source (Apache 2.0), Folding@home-style network of personal AI playtesters that amplify human curation—scouting new releases and producing Steam-style reviews backed by verifiable video receipts. Currently an early-stage prototype built to share and test with friends.
+An open-source (Apache 2.0), Folding@home-style network of personalized AI playtesters—configured to represent your own gaming preferences and shareable with others—to amplify human curation with Steam-style reviews backed by verifiable video receipts. Currently an early-stage prototype built to share and test with friends.
 
 ## The Problem
 
@@ -11,7 +11,7 @@ An open-source (Apache 2.0), Folding@home-style network of personal AI playteste
 
 ## Solution Components
 
-1. **Personalized Playtester Agent** — A visual VLM / computer-use harness that plays games on a user's behalf and generates Steam-style reviews backed by verifiable video receipts, amplifying the review side of discovery.
+1. **Personalized Playtester Agent** — A visual VLM / computer-use harness configured to represent your personal preferences and taste. It plays games on your behalf, generates Steam-style reviews with verifiable video receipts, and can be shared with friends or the community.
 2. **Token Sharing Deployment** — A distributed, opt-in runner where gamers contribute spare tokens/compute with zero consumer monetization.
 3. **Result Aggregation** — A shared backend/index that collects playtest outcomes, receipts, and quality signals across contributors.
 4. **Discoverability Feedback Loop** — Feeding aggregated, taste-aligned signal back into discovery so players can surface worthwhile games without wasting time or money.
@@ -19,6 +19,6 @@ An open-source (Apache 2.0), Folding@home-style network of personal AI playteste
 ## Project Phases
 
 1. **Phase 1 — Playtester Feasibility & Optimization:** Find and benchmark viable VLM/computer-use playtester approaches, verify gameplay feasibility, and optimize token/compute cost.
-2. **Phase 2 — Basic Personalized Curation:** Add taste profiles and structured, Steam-style review generation with verifiable video receipts.
+2. **Phase 2 — Basic Personalized Curation:** Define shareable preference profiles and generate taste-aligned, Steam-style reviews with verifiable video receipts.
 3. **Phase 3 — Sharing Network & Aggregation:** Stand up the basic distributed sharing setup so friends and collaborators can contribute tokens/compute and aggregate results.
 4. **Phase 4 — Polish:** Harden reliability, UX, and discovery feeds into a usable product.
