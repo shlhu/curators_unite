@@ -1,20 +1,20 @@
 # Curators Unite
 
-An open-source (Apache 2.0), Folding@home-style network of personal AI playtesters that scout new releases, produce verifiable video receipts, and filter out AI slop. Currently an early-stage prototype built to share and test with friends.
+An open-source (Apache 2.0), Folding@home-style network of personal AI playtesters that amplify human curation—scouting new releases and producing Steam-style reviews backed by verifiable video receipts. Currently an early-stage prototype built to share and test with friends.
 
 ## The Problem
 
-- **Slop flood:** Generative AI is flooding storefronts (Steam, Roblox, etc.) with low-effort clones, burying real games.
+- **Creation scaled, review didn't:** AI lowers the cost of making games, enabling far more low-effort releases. That becomes a discovery bottleneck because Steam's curation still depends on human purchases, human playtime, and human reviews.
 - **Broken filters:** Binary "uses AI" tags are useless when AI assists legitimate devs at every budget.
-- **Storefront inaction:** Platforms avoid AI gatekeeping due to compute costs, subjective taste liability, and anti-censorship stances.
-- **Broken B2C economics:** Paid third-party AI critics fail the "loser compute tax" (testing thousands of bad games loses money) and erode user trust.
+- **Storefront limits:** Platforms avoid automated quality gating due to compute costs, subjective taste liability, and anti-censorship stances.
+- **Broken B2C economics:** Paid third-party AI critics fail the "loser compute tax" (testing thousands of weak games loses money) and erode user trust.
 
 ## Solution Components
 
-1. **Personalized Playtester Agent** — A visual VLM / computer-use harness that plays games on a user's behalf and generates Steam-style reviews backed by verifiable video receipts.
+1. **Personalized Playtester Agent** — A visual VLM / computer-use harness that plays games on a user's behalf and generates Steam-style reviews backed by verifiable video receipts, amplifying the review side of discovery.
 2. **Token Sharing Deployment** — A distributed, opt-in runner where gamers contribute spare tokens/compute with zero consumer monetization.
 3. **Result Aggregation** — A shared backend/index that collects playtest outcomes, receipts, and quality signals across contributors.
-4. **Discoverability Feedback Loop** — Feeding aggregated, taste-aligned signal back into discovery so players can surface real games and skip the slop.
+4. **Discoverability Feedback Loop** — Feeding aggregated, taste-aligned signal back into discovery so players can surface worthwhile games without wasting time or money.
 
 ## Project Phases
 
