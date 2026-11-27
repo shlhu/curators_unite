@@ -1,0 +1,24 @@
+# Curators Unite
+
+An open-source (Apache 2.0), Folding@home-style distributed network of personal AI playtesters that scout new releases, produce verifiable video receipts, and filter out AI slop.
+
+## The Problem
+
+- **Slop flood:** Generative AI is flooding storefronts (Steam, Roblox, etc.) with low-effort clones, burying real games.
+- **Broken filters:** Binary "uses AI" tags are useless when AI assists legitimate devs at every budget.
+- **Storefront inaction:** Platforms avoid AI gatekeeping due to compute costs, subjective taste liability, and anti-censorship stances.
+- **Broken B2C economics:** Paid third-party AI critics fail the "loser compute tax" (testing thousands of bad games loses money) and erode user trust.
+
+## Solution Components
+
+1. **Personalized Playtester Agent** — A visual VLM / computer-use harness that plays games on a user's behalf and generates Steam-style reviews backed by verifiable video receipts.
+2. **Token Sharing Deployment** — A distributed, opt-in runner where gamers contribute spare tokens/compute with zero consumer monetization.
+3. **Result Aggregation** — A shared backend/index that collects playtest outcomes, receipts, and quality signals across contributors.
+4. **Discoverability Feedback Loop** — Feeding aggregated, taste-aligned signal back into discovery so players can surface real games and skip the slop.
+
+## Project Phases
+
+1. **Phase 1 — Playtester Feasibility & Optimization:** Find and benchmark viable VLM/computer-use playtester approaches, verify gameplay feasibility, and optimize token/compute cost.
+2. **Phase 2 — Basic Personalized Curation:** Add taste profiles and structured, Steam-style review generation with verifiable video receipts.
+3. **Phase 3 — Sharing Network & Aggregation:** Stand up the basic distributed sharing setup so friends and collaborators can contribute tokens/compute and aggregate results.
+4. **Phase 4 — Polish:** Harden reliability, UX, and discovery feeds into a usable product.
